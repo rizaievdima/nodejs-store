@@ -1,0 +1,10 @@
+extends template.pug
+
+block content
+  .container.mt-4
+    h1.text-center.mb-4 Category
+    .row
+      ul
+        each cat in categories
+          li 
+            a(href=`/category/${cat.toLowerCase()}`) #{cat}

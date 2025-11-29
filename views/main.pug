@@ -1,0 +1,17 @@
+extends template.pug
+
+block content
+  .container.mt-4
+
+    .row
+      .col-12
+      h1.text-center.mb-4  Phones
+      each item in phones
+        include blocks/card.pug 
+    .row
+      .col-12
+      h1.text-center.mb-4  Laptops
+      each item in laptops
+        include blocks/card.pug
+            
+          
